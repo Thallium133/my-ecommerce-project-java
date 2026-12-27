@@ -19,9 +19,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'maven'
-          cache-dependency-path: '**/pom.xml'
 
       - name: Build and test with Maven + JaCoCo coverage check
+        working-directory: ./my-ecommerce-project-java
         run: mvn -B verify
-        working-directory: ${{ github.workspace }}/my-ecommerce-project-java
