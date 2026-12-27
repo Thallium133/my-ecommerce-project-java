@@ -15,11 +15,11 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
+          cache: 'maven'
 
       - name: Build and test with Maven + JaCoCo coverage check
-        working-directory: ./my-ecommerce-project-java
         run: mvn -B verify
