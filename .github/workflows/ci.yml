@@ -19,7 +19,6 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'maven'
 
       - name: Build and test with Maven + JaCoCo coverage check
         run: mvn -B verify
